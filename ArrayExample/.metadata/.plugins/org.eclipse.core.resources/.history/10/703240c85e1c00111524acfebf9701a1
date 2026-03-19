@@ -1,0 +1,8 @@
+package TwoDimensionalExample;
+
+public class TwoDimensionalExample {
+	void Main(){
+		System.out.println("hello");
+	}
+
+}

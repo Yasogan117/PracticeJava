@@ -1,0 +1,29 @@
+package OOPSPractice;
+
+import java.util.Scanner;
+
+class Employee{
+	int empid;
+	String name;
+	String dept;
+	
+	void printresult() {
+		System.out.println(empid+" "+name+" "+dept);
+	}
+}
+public class ClassAndobjectExample2 {
+	public static void main(String[] args)
+	{
+		Scanner sc = new Scanner(System.in);
+		Employee obj = new Employee();
+		int id = sc.nextInt();
+		sc.nextLine();
+		String empname = sc.nextLine();
+		String empdept = sc.nextLine();
+		obj.empid=id;
+		obj.name=empname;
+		obj.dept =empdept;
+		obj.printresult();
+	}
+
+}

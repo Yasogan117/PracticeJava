@@ -1,0 +1,40 @@
+package ArrayFundamentalsExample;
+
+import java.util.Scanner;
+
+class Palindrome{
+
+	int arr[] = new int[5];
+	int num = arr.length;
+		int temp = num;
+		int sum =0;
+		int count=0;
+	
+	boolean iPalindrome(int n) {
+
+	while(num>0) {
+		int digit = num%10;
+		sum=sum*10+digit;
+		num/=10;
+		
+	} 
+	return (temp==sum)?true:false;
+	
+}
+}
+
+public class ArrayPalindromeExample {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n= sc.nextInt();
+		Palindrome obj = new Palindrome();
+		int count=0;
+		for(int i=0;i<n;i++) {
+			if(obj.iPalindrome(n)) {
+				count++;
+			}
+			
+		}System.out.println("Total"+count+"palindrome number there...");
+	}
+
+}

@@ -1,0 +1,12 @@
+package JavaPrograming;
+
+public class LoopStatementExample {
+public static void main(String[] args) {
+	//loop
+	//for loop
+	
+	for(int i=5;i>0;i--) {  //initalization ;validation ; update;
+		System.out.println("welcome yasogan");
+	}
+}
+}

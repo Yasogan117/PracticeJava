@@ -1,0 +1,28 @@
+package Fundamentals;
+
+public class ifelseCondition {
+	public static void main(String[]arg) {
+	float avrg = 70.00f;
+	String grade;
+	
+	if(avrg>90) {
+		grade = "A++";
+	}
+	else if(avrg>80)
+	{
+		grade = "A";
+	}
+	else if(avrg>70) {
+		grade = "B";
+	}
+	else if(avrg>60) {
+		grade = "C";
+	}
+	else if(avrg>50) {
+		grade = "D";
+	}
+	else {
+		grade = "No grade";
+	}
+	}
+}

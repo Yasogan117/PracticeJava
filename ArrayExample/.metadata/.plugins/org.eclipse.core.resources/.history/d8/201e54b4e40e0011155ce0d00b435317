@@ -1,0 +1,22 @@
+package OOPSPractice.Inheritnace;
+
+public class BankServicev1 {
+	
+	double balance ;
+	void deposit(float amount) {
+		balance = balance+amount;
+		System.out.println("Deposited done..");
+
+	}
+	
+	void withdrawl(float amount) {
+		balance = balance-amount;
+		System.out.println("transaction done....");
+	}
+	void checkbalance(){
+		System.out.println("Current balance :"+balance);
+		
+	}
+
+
+}

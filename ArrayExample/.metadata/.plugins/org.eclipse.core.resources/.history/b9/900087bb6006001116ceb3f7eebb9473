@@ -1,0 +1,16 @@
+package Fundamentals;
+
+import java.util.Scanner;
+
+public class InuputOutputExample {
+	
+	public static void main(String[] args) {
+		Scanner scan = new Scanner(System.in);  //object creation for scanner
+		
+		int num1 , num2;
+		
+		 num1 = scan.nextInt();
+		 num2 = scan.nextInt();
+	}
+
+}

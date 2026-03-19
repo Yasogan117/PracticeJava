@@ -1,0 +1,22 @@
+package String_Practice;
+
+public class StringMethodsExample {
+	public static void main(String[] args) {
+		String text = "Govindraj is funny guy😪😪!!!";
+		int size = text.length();
+		
+		System.out.println("Total size -> "+ size);
+		System.out.println(text.charAt(2));
+		System.out.println(text.indexOf('r'));
+		System.out.println(text.lastIndexOf('!'));
+		
+		text = text.toLowerCase();
+		System.out.println( text);
+		text = text.toUpperCase();
+		System.out.println(text);
+		
+		String name = "Mani Kumar";
+		System.out.println(name.substring(0));
+	}
+
+}

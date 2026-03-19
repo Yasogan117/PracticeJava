@@ -1,0 +1,35 @@
+package OOPS;
+import java.util.Scanner;
+
+public class Example {
+	
+	    public static void main(String[] args){
+	 Scanner sc = new Scanner(System.in);
+	 String Name = sc.nextLine();
+	 int empid = sc.nextInt();
+	 int Attendance = sc.nextInt();
+
+	 if(Attendance < 0){
+	    System.out.println("Invalid input");
+	 }else{
+	    System.out.println("Employee Name: " + Name);
+	    System.out.println("Employee ID: " + empid);
+	    System.out.println("Attendance: " + Attendance + "%");
+
+	    if(Attendance>=90){
+	        System.out.println("Statuc: Outstanding Employee");
+	    }
+	    else if(Attendance>=75){
+	        System.out.println("Status: Satisfactory");
+	    }
+	    else if(Attendance>=50){
+	        System.out.println("Status: Need Improvemenf");
+	    }
+	    else{
+	        System.out.println("Status: on Probation");
+	    }
+	 }
+	 sc.close();
+	}
+	}
+

@@ -1,0 +1,22 @@
+package String_Practice;
+
+import java.util.Scanner;
+
+public class DuplicateCharacter {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the Value");
+		String s = sc.nextLine();
+		
+		char[] ch = s.toCharArray();
+		System.out.println("Enter the Duplicate Value");
+		for(int i=0;i<s.length();i++) {
+			for(int j=0;j<s.length();j++) {
+				if(ch[i]==ch[j])
+					System.out.println(ch[j]);
+					break;
+			}
+		}
+	}
+
+}

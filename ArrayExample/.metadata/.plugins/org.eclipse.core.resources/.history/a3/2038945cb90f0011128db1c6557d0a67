@@ -1,0 +1,12 @@
+package JavaPrograming;
+
+public class OperatorExample {
+	public static void main(String[] args) {
+	//operators
+	//Comparsion operator
+	//==
+	int a=10;
+	int b=6;
+	System.out.println(a==b);
+	}
+}

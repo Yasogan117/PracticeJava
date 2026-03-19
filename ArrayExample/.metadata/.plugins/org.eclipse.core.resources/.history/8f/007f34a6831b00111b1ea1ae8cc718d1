@@ -1,0 +1,18 @@
+package ArrayFundamentalsExample;
+
+public class SingleDimensionExample {
+	public static void main(String[] args) {
+		
+		
+		int rollno[] = new int[10];   //array declartion
+		
+		rollno[1]=101;
+		rollno[2]=103;
+		
+		System.out.println(rollno[1]);
+		
+		
+		
+	}
+
+}

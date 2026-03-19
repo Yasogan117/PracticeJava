@@ -1,0 +1,12 @@
+class Main{
+public static void main(String[] args){
+int a=36;
+int b=60;
+int hcf,i;
+ for(i=o;i<a||i<b;i++){
+if(a%i==0&&b%==0){
+hcf=i;
+}
+System.out.println("result"+hcf);
+}
+}

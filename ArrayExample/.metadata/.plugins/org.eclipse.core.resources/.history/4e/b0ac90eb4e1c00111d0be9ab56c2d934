@@ -1,0 +1,26 @@
+package TwoDimensionalExample;
+
+import java.util.Scanner;
+
+public class TwoDimensionalArray {
+	
+	static int getExample(int nums[]) {
+		int sum=0;
+		for(int i=0;i<nums.length;i++) 
+		{
+			sum = sum+nums[i];
+		}  
+	return sum;
+}
+public static void main(String a[]) {
+//		int arr[] = {12,45,67,89,45,89};
+	Scanner sc = new Scanner(System.in);
+	System.out.println("Enter the value:");
+	int n = sc.nextInt();
+	int arr[] = new int[n];
+		
+		System.out.print("The total array is :"+ getExample(arr));
+		
+		
+	}
+}

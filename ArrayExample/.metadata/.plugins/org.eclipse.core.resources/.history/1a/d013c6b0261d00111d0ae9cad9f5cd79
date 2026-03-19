@@ -1,0 +1,28 @@
+package TwoDimensionalExample;
+
+import java.util.Scanner;
+
+public class MatriceArray {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter Matirx n Number input");
+		int n = sc.nextInt();
+		int arr1[][]=new int[3][3];
+		int arr2[][]=new int[n][n];
+		int i,j;
+		
+		for(i=0;i<arr1.length;i++) {
+			for(j=0;j<arr1.length;i++) {
+				arr1[i][j]=sc.nextInt();
+				
+			}
+		}
+		for(i=0;i<arr1.length;i++) {
+			for( j=0;j<arr1.length;j++) {
+				System.out.print(arr1[i][j]+" ");
+			}
+			System.out.println();
+		}
+	}
+
+}

@@ -1,0 +1,32 @@
+package ArrayFundamentalsExample;
+
+
+
+public class ArrayPalindromeExample {
+	public static void main(String[] args) {
+	
+		int arr[] = {112,141,908,454,67};
+		int count =0;
+		for (int num:arr) {
+			int temp = num;
+			int sum =0;
+			
+
+		while(num!=0) {
+			int digit = num%10;
+			sum=sum*10+digit;
+			num/=10;
+			
+		}
+		if(temp == sum) {
+			count++;
+		}
+		}
+		
+		System.out.println("total is palindorme"+ count);
+		
+		
+		
+	}
+
+}

@@ -1,0 +1,22 @@
+package OOPSPractice;
+
+class Employee{
+	int empid;
+	String name;
+	String dept;
+	
+	void printresult() {
+		System.out.println(empid+" "+name+" "+dept);
+	}
+}
+public class ClassAndobjectExample2 {
+	public static void main(String[] args)
+	{
+		Employee obj = new Employee();
+		obj.empid=107;
+		obj.name="yaso";
+		obj.dept ="cse";
+		obj.printresult();
+	}
+
+}

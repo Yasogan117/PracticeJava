@@ -1,0 +1,16 @@
+package OOPSPractice.Inheritnace;
+
+import java.util.Scanner;
+
+public class InheritanceApplication {
+	public static void main(String[] args) {
+		BankServicev1 obj = new BankServicev1();
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the amount");
+		double balance =sc.nextDouble();
+		obj.deposit(1000.0f);
+		obj.withdrawl(8000.0f);
+		obj.checkbalance();
+	}
+
+}

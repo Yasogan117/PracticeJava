@@ -1,0 +1,19 @@
+class Palindrome{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int rem,temp=n,sum=0;
+
+while(n>0){
+rem=temp%10;
+sum = 10*sum+rem;
+temp=temp/10;
+}
+if(n==sum){
+System.out.println("palindrome");
+}
+else{
+System.out.println("not palindrome");
+}
+}
+}

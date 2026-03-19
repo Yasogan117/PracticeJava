@@ -1,0 +1,33 @@
+package OOPS;
+
+class Employee{
+	int empid;
+	String empName;
+	int age;
+	String gender;
+	
+	/*Employee()
+	{
+		System.out.println("object creation....");
+	}
+	*/
+	
+	Employee(int num){
+		System.out.println("The value is :" + num);
+	}
+}
+
+
+
+
+
+public class ConstructorExample {
+	
+	public static void main(String[] args) {
+		
+		Employee e = new Employee(12);
+		e.empid=670;
+		
+	}
+
+}

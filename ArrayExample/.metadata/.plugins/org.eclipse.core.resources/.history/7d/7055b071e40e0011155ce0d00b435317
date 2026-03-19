@@ -1,0 +1,11 @@
+package OOPSPractice.Inheritnace;
+
+public class InheritanceApplication {
+	public static void main(String[] args) {
+		BankServicev1 obj = new BankServicev1();
+		obj.deposit(1000.0f);
+		obj.withdrawl(8000.0f);
+		obj.checkbalance();
+	}
+
+}

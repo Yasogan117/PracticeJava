@@ -1,0 +1,11 @@
+package String_Practice;
+
+public class StringMethodsExample {
+	public static void main(String[] args) {
+		String test = "Govindraj is funny guy!!!";
+		int size = test.length();
+		
+		System.out.println("Total size -> "+ size);
+	}
+
+}
